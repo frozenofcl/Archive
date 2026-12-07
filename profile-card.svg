@@ -1,0 +1,351 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 448" width="960" height="448" fill="none" role="img" aria-label="Sabareesh G (@frozenofcl) — GitHub Dark Minimal Profile Card">
+  <defs>
+    <!-- Subtle Ambient Top Sheen -->
+    <radialGradient id="gh-sheen" cx="15%" cy="0%" r="48%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#58a6ff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="divider-glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="bar-shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="959" height="447" rx="12"/>
+    </clipPath>
+    <clipPath id="avatar-clip">
+      <circle cx="68" cy="76" r="32"/>
+    </clipPath>
+    <clipPath id="divider-clip">
+      <rect x="32" y="141" width="896" height="2"/>
+    </clipPath>
+    <clipPath id="lang-clip">
+      <rect x="584" y="190" width="326" height="8" rx="4"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+      @keyframes orbitSlow {
+        from { transform: rotate(0deg); }
+        to   { transform: rotate(360deg); }
+      }
+      @keyframes statusPing {
+        0%   { transform: scale(0.95); opacity: 0.72; }
+        70%  { transform: scale(2.0); opacity: 0; }
+        100% { transform: scale(2.0); opacity: 0; }
+      }
+      @keyframes status1 {
+        0%, 29%   { opacity: 1; }
+        33%, 96%  { opacity: 0; }
+        100%      { opacity: 1; }
+      }
+      @keyframes status2 {
+        0%, 31%   { opacity: 0; }
+        35%, 62%  { opacity: 1; }
+        66%, 100% { opacity: 0; }
+      }
+      @keyframes status3 {
+        0%, 64%   { opacity: 0; }
+        68%, 95%  { opacity: 1; }
+        99%, 100% { opacity: 0; }
+      }
+      @keyframes glintSlide {
+        0%   { transform: translateX(-140px); }
+        100% { transform: translateX(960px); }
+      }
+      @keyframes shimmerSlide {
+        0%   { transform: translateX(-110px); }
+        100% { transform: translateX(380px); }
+      }
+      @keyframes repoFocus1 {
+        0%, 29%, 100% { stroke: #58a6ff; stroke-opacity: 0.72; }
+        34%, 94%      { stroke: #30363d; stroke-opacity: 1; }
+      }
+      @keyframes repoFocus2 {
+        0%, 29%   { stroke: #30363d; stroke-opacity: 1; }
+        34%, 62%  { stroke: #58a6ff; stroke-opacity: 0.72; }
+        67%, 100% { stroke: #30363d; stroke-opacity: 1; }
+      }
+      @keyframes repoFocus3 {
+        0%, 62%   { stroke: #30363d; stroke-opacity: 1; }
+        67%, 95%  { stroke: #58a6ff; stroke-opacity: 0.72; }
+        100%      { stroke: #30363d; stroke-opacity: 1; }
+      }
+      @keyframes cellPulseHi {
+        0%, 100% { opacity: 0.80; }
+        50%      { opacity: 1; }
+      }
+      @keyframes cellPulseLo {
+        0%, 100% { opacity: 0.62; }
+        50%      { opacity: 0.96; }
+      }
+
+      .avatar-arc {
+        transform-origin: 68px 76px;
+        animation: orbitSlow 24s linear infinite;
+      }
+      .beacon-ping {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: statusPing 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .st-1 { animation: status1 9s ease-in-out infinite; }
+      .st-2 { animation: status2 9s ease-in-out infinite; }
+      .st-3 { animation: status3 9s ease-in-out infinite; }
+      .div-glint { animation: glintSlide 6.5s linear infinite; }
+      .lang-shimmer { animation: shimmerSlide 5.2s ease-in-out infinite; }
+      .repo-1 { animation: repoFocus1 9s ease-in-out infinite; }
+      .repo-2 { animation: repoFocus2 9s ease-in-out infinite; }
+      .repo-3 { animation: repoFocus3 9s ease-in-out infinite; }
+      .cell-hi { animation: cellPulseHi 4.4s ease-in-out infinite; }
+      .cell-lo { animation: cellPulseLo 4.4s ease-in-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .avatar-arc, .beacon-ping, .st-1, .st-2, .st-3, .div-glint,
+        .lang-shimmer, .repo-1, .repo-2, .repo-3, .cell-hi, .cell-lo {
+          animation: none !important;
+        }
+        .st-2, .st-3 { opacity: 0 !important; }
+        .st-1 { opacity: 1 !important; }
+        .div-glint, .lang-shimmer { opacity: 0 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- ==================== GITHUB DARK CANVAS ==================== -->
+  <rect x="0.5" y="0.5" width="959" height="447" rx="12" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="959" height="447" rx="12" fill="url(#gh-sheen)"/>
+  <rect x="0.5" y="0.5" width="959" height="447" rx="12" stroke="#30363d" stroke-width="1"/>
+
+  <!-- ==================== 1. MINIMAL PROFILE HEADER ==================== -->
+  <!-- Avatar + Thin Orbit + Green Status -->
+  <g>
+    <circle cx="68" cy="76" r="37" stroke="#30363d" stroke-width="1"/>
+    <circle cx="68" cy="76" r="37" stroke="#58a6ff" stroke-opacity="0.72" stroke-width="1.5" stroke-dasharray="28 205" stroke-linecap="round" class="avatar-arc"/>
+
+    <circle cx="68" cy="76" r="32" fill="#161b22"/>
+    <text x="68" y="83" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#e6edf3">F</text>
+    <image x="36" y="44" width="64" height="64" href="data:image/jpeg;base64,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" clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"/>
+    <circle cx="68" cy="76" r="32" stroke="#30363d" stroke-width="1"/>
+
+    <!-- GitHub Online Green Dot -->
+    <circle cx="91" cy="99" r="7" fill="#0d1117"/>
+    <circle cx="91" cy="99" r="5" stroke="#3fb950" stroke-width="1.3" class="beacon-ping"/>
+    <circle cx="91" cy="99" r="4" fill="#3fb950"/>
+  </g>
+
+  <!-- Name, Handle, Bio & Minimal Links -->
+  <g>
+    <text x="122" y="65" class="sans" font-size="24" font-weight="700" letter-spacing="-0.4" fill="#e6edf3">Sabareesh G</text>
+    <text x="269" y="65" class="mono" font-size="13.5" font-weight="500" fill="#8b949e">@frozenofcl</text>
+
+    <text x="122" y="90" class="sans" font-size="13.5" fill="#8b949e">Trying to be a human — building AI tools, web systems &amp; Rust utilities.</text>
+
+    <text x="122" y="114" class="mono" font-size="11.5" fill="#58a6ff">frozenn.in</text>
+    <text x="200" y="114" class="mono" font-size="11.5" fill="#6e7681">·</text>
+    <text x="215" y="114" class="mono" font-size="11.5" fill="#8b949e">DevSnapz</text>
+    <text x="279" y="114" class="mono" font-size="11.5" fill="#6e7681">·</text>
+    <text x="294" y="114" class="mono" font-size="11.5" fill="#8b949e">Solunar</text>
+  </g>
+
+  <!-- Right Live Status Pill & Clean Inline Stats -->
+  <g>
+    <rect x="738" y="42" width="190" height="30" rx="15" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="756" cy="57" r="4.5" stroke="#3fb950" stroke-width="1.2" class="beacon-ping"/>
+    <circle cx="756" cy="57" r="3" fill="#3fb950"/>
+
+    <text x="770" y="61" class="mono st-1" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#e6edf3">Building DevSnapz</text>
+    <text x="770" y="61" class="mono st-2" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#58a6ff">Exploring Rust + AI</text>
+    <text x="770" y="61" class="mono st-3" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#3fb950">Open to collaborate</text>
+
+    <!-- Minimal GitHub Stats Line -->
+    <text x="928" y="112" text-anchor="end" class="sans" font-size="12.5" fill="#8b949e">
+      <tspan font-weight="600" fill="#e6edf3">36</tspan> repos   ·   <tspan font-weight="600" fill="#e6edf3">35</tspan> stars   ·   <tspan font-weight="600" fill="#e6edf3">13</tspan> followers
+    </text>
+  </g>
+
+  <!-- Hairline Divider with Soft Glint -->
+  <line x1="32" y1="142" x2="928" y2="142" stroke="#21262d" stroke-width="1"/>
+  <g clip-path="url(#divider-clip)">
+    <rect x="32" y="141" width="120" height="1.5" fill="url(#divider-glint)" class="div-glint"/>
+  </g>
+
+  <!-- ==================== 2. LEFT COLUMN: PINNED REPOSITORIES ==================== -->
+  <g>
+    <text x="32" y="172" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#8b949e">PINNED REPOSITORIES</text>
+
+    <!-- Repo 1: DevSnapz -->
+    <g>
+      <rect x="32" y="186" width="510" height="58" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.72" stroke-width="1" class="repo-1"/>
+      <g transform="translate(46, 198) scale(0.85)" fill="#8b949e">
+        <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+      </g>
+      <text x="65" y="208.5" class="sans" font-size="13.5" font-weight="600" fill="#58a6ff">DevSnapz/web</text>
+      <rect x="164" y="196" width="46" height="17" rx="8.5" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+      <text x="187" y="207.5" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#8b949e">Public</text>
+
+      <circle cx="418" cy="204.5" r="4" fill="#3178c6"/>
+      <text x="427" y="208" class="sans" font-size="11" fill="#8b949e">TypeScript</text>
+      <text x="528" y="208" text-anchor="end" class="mono" font-size="10" fill="#3fb950">active</text>
+
+      <text x="46" y="230" class="sans" font-size="12" fill="#8b949e">Skill-gap matrix &amp; co-builder matching hub for student engineers</text>
+    </g>
+
+    <!-- Repo 2: AiVerse -->
+    <g>
+      <rect x="32" y="254" width="510" height="58" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" class="repo-2"/>
+      <g transform="translate(46, 266) scale(0.85)" fill="#8b949e">
+        <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+      </g>
+      <text x="65" y="276.5" class="sans" font-size="13.5" font-weight="600" fill="#58a6ff">frozenofcl/AiVerse</text>
+      <rect x="188" y="264" width="46" height="17" rx="8.5" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+      <text x="211" y="275.5" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#8b949e">Public</text>
+
+      <circle cx="418" cy="272.5" r="4" fill="#3178c6"/>
+      <text x="427" y="276" class="sans" font-size="11" fill="#8b949e">TypeScript</text>
+      <g transform="translate(507, 267.5) scale(0.72)" fill="#8b949e">
+        <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
+      </g>
+      <text x="528" y="276" text-anchor="end" class="sans" font-size="11" fill="#8b949e">3</text>
+
+      <text x="46" y="298" class="sans" font-size="12" fill="#8b949e">Open-source AI encyclopedia &amp; multi-agent browser sandbox</text>
+    </g>
+
+    <!-- Repo 3: SoundDrive -->
+    <g>
+      <rect x="32" y="322" width="510" height="58" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" class="repo-3"/>
+      <g transform="translate(46, 334) scale(0.85)" fill="#8b949e">
+        <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+      </g>
+      <text x="65" y="344.5" class="sans" font-size="13.5" font-weight="600" fill="#58a6ff">frozenofcl/SoundDrive</text>
+      <rect x="215" y="332" width="46" height="17" rx="8.5" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+      <text x="238" y="343.5" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#8b949e">Public</text>
+
+      <circle cx="418" cy="340.5" r="4" fill="#dea584"/>
+      <text x="427" y="344" class="sans" font-size="11" fill="#8b949e">Rust</text>
+      <g transform="translate(507, 335.5) scale(0.72)" fill="#8b949e">
+        <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
+      </g>
+      <text x="528" y="344" text-anchor="end" class="sans" font-size="11" fill="#8b949e">1</text>
+
+      <text x="46" y="366" class="sans" font-size="12" fill="#8b949e">Monochrome 10-band parametric EQ &amp; Windows audio console</text>
+    </g>
+  </g>
+
+  <!-- ==================== 3. RIGHT COLUMN: LANGUAGES & PULSE ==================== -->
+  <g>
+    <!-- Languages Section -->
+    <rect x="566" y="158" width="362" height="222" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="584" y="179" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.0" fill="#8b949e">LANGUAGES</text>
+    <text x="910" y="179" text-anchor="end" class="mono" font-size="10" fill="#6e7681">33 original repos</text>
+
+    <!-- GitHub Stacked Language Bar (326px wide) -->
+    <g clip-path="url(#lang-clip)">
+      <rect x="584" y="190" width="112" height="8" fill="#3178c6"/>
+      <rect x="698" y="190" width="56" height="8" fill="#f1e05a"/>
+      <rect x="756" y="190" width="33" height="8" fill="#dea584"/>
+      <rect x="791" y="190" width="33" height="8" fill="#b07219"/>
+      <rect x="826" y="190" width="23" height="8" fill="#3572A5"/>
+      <rect x="851" y="190" width="59" height="8" fill="#30363d"/>
+      <rect x="584" y="190" width="90" height="8" fill="url(#bar-shimmer)" class="lang-shimmer"/>
+    </g>
+
+    <!-- Clean 2-Column GitHub Language Legend -->
+    <g class="sans" font-size="11.5">
+      <circle cx="589" cy="218" r="4" fill="#3178c6"/>
+      <text x="599" y="222" font-weight="600" fill="#e6edf3">TypeScript <tspan font-weight="400" fill="#8b949e">34%</tspan></text>
+
+      <circle cx="756" cy="218" r="4" fill="#f1e05a"/>
+      <text x="766" y="222" font-weight="600" fill="#e6edf3">JavaScript <tspan font-weight="400" fill="#8b949e">17%</tspan></text>
+
+      <circle cx="589" cy="241" r="4" fill="#dea584"/>
+      <text x="599" y="245" font-weight="600" fill="#e6edf3">Rust <tspan font-weight="400" fill="#8b949e">10%</tspan></text>
+
+      <circle cx="756" cy="241" r="4" fill="#b07219"/>
+      <text x="766" y="245" font-weight="600" fill="#e6edf3">Java <tspan font-weight="400" fill="#8b949e">10%</tspan></text>
+
+      <circle cx="589" cy="264" r="4" fill="#3572A5"/>
+      <text x="599" y="268" font-weight="600" fill="#e6edf3">Python <tspan font-weight="400" fill="#8b949e">7%</tspan></text>
+
+      <circle cx="756" cy="264" r="4" fill="#6e7681"/>
+      <text x="766" y="268" font-weight="600" fill="#e6edf3">Other <tspan font-weight="400" fill="#8b949e">22%</tspan></text>
+    </g>
+
+    <line x1="584" y1="283" x2="910" y2="283" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Contribution Pulse Grid -->
+    <text x="584" y="301" class="mono" font-size="10" font-weight="600" letter-spacing="1.0" fill="#8b949e">ACTIVITY</text>
+    <text x="910" y="301" text-anchor="end" class="mono" font-size="9.5" fill="#3fb950">shipping</text>
+
+      <rect x="584.0" y="310.0" width="13" height="13" rx="2.5" fill="#161b22" stroke="#30363d" stroke-width="0.8" class="cell-lo" style="animation-delay: 0.0s;"/>
+      <rect x="602.4" y="310.0" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 0.14s;"/>
+      <rect x="620.8" y="310.0" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 0.28s;"/>
+      <rect x="639.2" y="310.0" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 0.42s;"/>
+      <rect x="657.6" y="310.0" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 0.56s;"/>
+      <rect x="676.0" y="310.0" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 0.7s;"/>
+      <rect x="694.4" y="310.0" width="13" height="13" rx="2.5" fill="#161b22" stroke="#30363d" stroke-width="0.8" class="cell-lo" style="animation-delay: 0.84s;"/>
+      <rect x="712.8" y="310.0" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 0.98s;"/>
+      <rect x="731.2" y="310.0" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 1.12s;"/>
+      <rect x="749.6" y="310.0" width="13" height="13" rx="2.5" fill="#39d353" class="cell-hi" style="animation-delay: 1.26s;"/>
+      <rect x="768.0" y="310.0" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 1.4s;"/>
+      <rect x="786.4" y="310.0" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 1.54s;"/>
+      <rect x="804.8" y="310.0" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 1.68s;"/>
+      <rect x="823.2" y="310.0" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 1.82s;"/>
+      <rect x="841.6" y="310.0" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 1.96s;"/>
+      <rect x="860.0" y="310.0" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 2.1s;"/>
+      <rect x="878.4" y="310.0" width="13" height="13" rx="2.5" fill="#39d353" class="cell-hi" style="animation-delay: 2.24s;"/>
+      <rect x="896.8" y="310.0" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 2.38s;"/>
+      <rect x="584.0" y="328.4" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 0.25s;"/>
+      <rect x="602.4" y="328.4" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 0.39s;"/>
+      <rect x="620.8" y="328.4" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 0.53s;"/>
+      <rect x="639.2" y="328.4" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 0.67s;"/>
+      <rect x="657.6" y="328.4" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 0.81s;"/>
+      <rect x="676.0" y="328.4" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 0.95s;"/>
+      <rect x="694.4" y="328.4" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 1.09s;"/>
+      <rect x="712.8" y="328.4" width="13" height="13" rx="2.5" fill="#39d353" class="cell-hi" style="animation-delay: 1.23s;"/>
+      <rect x="731.2" y="328.4" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 1.37s;"/>
+      <rect x="749.6" y="328.4" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 1.51s;"/>
+      <rect x="768.0" y="328.4" width="13" height="13" rx="2.5" fill="#39d353" class="cell-hi" style="animation-delay: 1.65s;"/>
+      <rect x="786.4" y="328.4" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 1.79s;"/>
+      <rect x="804.8" y="328.4" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 1.93s;"/>
+      <rect x="823.2" y="328.4" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 2.07s;"/>
+      <rect x="841.6" y="328.4" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 2.21s;"/>
+      <rect x="860.0" y="328.4" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 2.35s;"/>
+      <rect x="878.4" y="328.4" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 2.49s;"/>
+      <rect x="896.8" y="328.4" width="13" height="13" rx="2.5" fill="#39d353" class="cell-hi" style="animation-delay: 2.63s;"/>
+      <rect x="584.0" y="346.8" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 0.5s;"/>
+      <rect x="602.4" y="346.8" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 0.64s;"/>
+      <rect x="620.8" y="346.8" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 0.78s;"/>
+      <rect x="639.2" y="346.8" width="13" height="13" rx="2.5" fill="#39d353" class="cell-hi" style="animation-delay: 0.92s;"/>
+      <rect x="657.6" y="346.8" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 1.06s;"/>
+      <rect x="676.0" y="346.8" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 1.2s;"/>
+      <rect x="694.4" y="346.8" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 1.34s;"/>
+      <rect x="712.8" y="346.8" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 1.48s;"/>
+      <rect x="731.2" y="346.8" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 1.62s;"/>
+      <rect x="749.6" y="346.8" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 1.76s;"/>
+      <rect x="768.0" y="346.8" width="13" height="13" rx="2.5" fill="#0e4429" class="cell-lo" style="animation-delay: 1.9s;"/>
+      <rect x="786.4" y="346.8" width="13" height="13" rx="2.5" fill="#39d353" class="cell-hi" style="animation-delay: 2.04s;"/>
+      <rect x="804.8" y="346.8" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 2.18s;"/>
+      <rect x="823.2" y="346.8" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 2.32s;"/>
+      <rect x="841.6" y="346.8" width="13" height="13" rx="2.5" fill="#39d353" class="cell-hi" style="animation-delay: 2.46s;"/>
+      <rect x="860.0" y="346.8" width="13" height="13" rx="2.5" fill="#26a641" class="cell-hi" style="animation-delay: 2.6s;"/>
+      <rect x="878.4" y="346.8" width="13" height="13" rx="2.5" fill="#006d32" class="cell-lo" style="animation-delay: 2.74s;"/>
+      <rect x="896.8" y="346.8" width="13" height="13" rx="2.5" fill="#39d353" class="cell-hi" style="animation-delay: 2.88s;"/>
+  </g>
+
+  <!-- ==================== 4. MINIMAL FOOTER ==================== -->
+  <line x1="32" y1="398" x2="928" y2="398" stroke="#21262d" stroke-width="1"/>
+  <text x="32" y="423" class="mono" font-size="11" fill="#8b949e">TypeScript  ·  React  ·  Node.js  ·  Rust  ·  Python  ·  PostgreSQL</text>
+  <text x="928" y="423" text-anchor="end" class="mono" font-size="11" fill="#58a6ff">github.com/frozenofcl</text>
+</svg>
