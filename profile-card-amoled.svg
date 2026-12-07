@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 384" width="880" height="384" fill="none" role="img" aria-label="Sabareesh G (@frozenofcl) — AMOLED Aesthetic Profile Card">
+  <defs>
+    <!-- Ice / Lavender Aesthetic Gradients on Pure #000000 -->
+    <linearGradient id="ice-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a6e3ff"/>
+      <stop offset="50%" stop-color="#9cb8ff"/>
+      <stop offset="100%" stop-color="#d2bfff"/>
+    </linearGradient>
+
+    <linearGradient id="rim-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9be2ff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#9be2ff" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#d2bfff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d2bfff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="divider-glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9be2ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#9be2ff" stop-opacity="0.8"/>
+      <stop offset="85%" stop-color="#d2bfff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#d2bfff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="glass-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="aura-ice" cx="11%" cy="28%" r="38%">
+      <stop offset="0%" stop-color="#7cc4ff" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#7cc4ff" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="aura-lavender" cx="88%" cy="84%" r="36%">
+      <stop offset="0%" stop-color="#c9b8ff" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#c9b8ff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="wave-fade-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="88%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <mask id="wave-fade" maskUnits="userSpaceOnUse" x="544" y="246" width="282" height="62">
+      <rect x="544" y="246" width="282" height="62" fill="url(#wave-fade-grad)"/>
+    </mask>
+
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="879" height="383" rx="20"/>
+    </clipPath>
+    <clipPath id="avatar-clip">
+      <circle cx="92" cy="104" r="44"/>
+    </clipPath>
+    <clipPath id="divider-clip">
+      <rect x="36" y="191" width="808" height="2"/>
+    </clipPath>
+    <clipPath id="lang-clip">
+      <rect x="54" y="250" width="440" height="8" rx="4"/>
+    </clipPath>
+    <clipPath id="wave-clip">
+      <rect x="544" y="246" width="282" height="62" rx="8"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+      @keyframes orbitSpin {
+        from { transform: rotate(0deg); }
+        to   { transform: rotate(360deg); }
+      }
+      @keyframes orbitCounter {
+        from { transform: rotate(360deg); }
+        to   { transform: rotate(0deg); }
+      }
+      @keyframes mintPing {
+        0%   { transform: scale(0.92); opacity: 0.8; }
+        72%  { transform: scale(2.1); opacity: 0; }
+        100% { transform: scale(2.1); opacity: 0; }
+      }
+      @keyframes sigDraw {
+        0%, 60%   { stroke-dashoffset: 0; opacity: 1; }
+        72%, 76%  { stroke-dashoffset: 1.05; opacity: 0.35; }
+        92%, 100% { stroke-dashoffset: 0; opacity: 1; }
+      }
+      @keyframes dotGlow {
+        0%, 100% { transform: scale(1); opacity: 0.85; }
+        50%      { transform: scale(1.25); opacity: 1; }
+      }
+      @keyframes rimSlide {
+        0%   { transform: translateX(-280px); }
+        100% { transform: translateX(920px); }
+      }
+      @keyframes glintSlide {
+        0%   { transform: translateX(-140px); }
+        100% { transform: translateX(880px); }
+      }
+      @keyframes shimmerSlide {
+        0%   { transform: translateX(-120px); }
+        100% { transform: translateX(520px); }
+      }
+      @keyframes waveFlow {
+        from { transform: translateX(0px); }
+        to   { transform: translateX(-140px); }
+      }
+      @keyframes twinkleStar {
+        0%, 100% { opacity: 0.18; }
+        50%      { opacity: 0.72; }
+      }
+      @keyframes status1 {
+        0%, 29%   { opacity: 1; }
+        33%, 96%  { opacity: 0; }
+        100%      { opacity: 1; }
+      }
+      @keyframes status2 {
+        0%, 31%   { opacity: 0; }
+        35%, 62%  { opacity: 1; }
+        66%, 100% { opacity: 0; }
+      }
+      @keyframes status3 {
+        0%, 64%   { opacity: 0; }
+        68%, 95%  { opacity: 1; }
+        99%, 100% { opacity: 0; }
+      }
+
+      .orbit-cw {
+        transform-origin: 92px 104px;
+        animation: orbitSpin 20s linear infinite;
+      }
+      .orbit-ccw {
+        transform-origin: 92px 104px;
+        animation: orbitCounter 30s linear infinite;
+      }
+      .beacon-ping {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: mintPing 2.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .sig-draw {
+        stroke-dasharray: 1.05;
+        stroke-dashoffset: 0;
+        animation: sigDraw 8.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .sig-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: dotGlow 3s ease-in-out infinite;
+      }
+      .rim-beam { animation: rimSlide 7.5s ease-in-out infinite; }
+      .div-glint { animation: glintSlide 6s linear infinite; }
+      .lang-shimmer { animation: shimmerSlide 5s ease-in-out infinite; }
+      .wave-1 { animation: waveFlow 4.2s linear infinite; }
+      .wave-2 { animation: waveFlow 6.4s linear infinite; }
+      .twinkle { animation: twinkleStar 4s ease-in-out infinite; }
+      .st-1 { animation: status1 9s ease-in-out infinite; }
+      .st-2 { animation: status2 9s ease-in-out infinite; }
+      .st-3 { animation: status3 9s ease-in-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .orbit-cw, .orbit-ccw, .beacon-ping, .sig-draw, .sig-dot,
+        .rim-beam, .div-glint, .lang-shimmer, .wave-1, .wave-2,
+        .twinkle, .st-1, .st-2, .st-3 {
+          animation: none !important;
+        }
+        .st-2, .st-3 { opacity: 0 !important; }
+        .st-1 { opacity: 1 !important; }
+        .rim-beam, .div-glint, .lang-shimmer { opacity: 0 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- ==================== 0. PURE #000000 AMOLED CANVAS ==================== -->
+  <rect width="880" height="384" rx="20" fill="#000000"/>
+  <rect width="880" height="384" rx="20" fill="url(#aura-ice)"/>
+  <rect width="880" height="384" rx="20" fill="url(#aura-lavender)"/>
+
+  <!-- Subtle Starlight Specks -->
+  <circle cx="210" cy="34" r="1.0" fill="#e6f2ff" fill-opacity="0.35" class="twinkle" style="animation-delay: 0.0s;"/>
+  <circle cx="498" cy="28" r="1.2" fill="#e6f2ff" fill-opacity="0.45" class="twinkle" style="animation-delay: 0.7s;"/>
+  <circle cx="618" cy="42" r="0.9" fill="#e6f2ff" fill-opacity="0.3" class="twinkle" style="animation-delay: 1.4s;"/>
+  <circle cx="792" cy="138" r="1.1" fill="#e6f2ff" fill-opacity="0.38" class="twinkle" style="animation-delay: 0.5s;"/>
+  <circle cx="842" cy="168" r="0.8" fill="#e6f2ff" fill-opacity="0.25" class="twinkle" style="animation-delay: 1.9s;"/>
+  <circle cx="52" cy="178" r="1.0" fill="#e6f2ff" fill-opacity="0.32" class="twinkle" style="animation-delay: 1.1s;"/>
+  <circle cx="466" cy="176" r="0.9" fill="#e6f2ff" fill-opacity="0.28" class="twinkle" style="animation-delay: 2.2s;"/>
+  <circle cx="830" cy="356" r="1.1" fill="#e6f2ff" fill-opacity="0.35" class="twinkle" style="animation-delay: 0.9s;"/>
+
+  <!-- Top Border Specular Glint -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="260" height="1.5" fill="url(#rim-sweep)" class="rim-beam"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="383" rx="20" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1"/>
+
+  <!-- ==================== 1. IDENTITY HEADER ==================== -->
+  <!-- Seamless OLED Avatar Ring -->
+  <g>
+    <circle cx="92" cy="104" r="54" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+    <circle cx="92" cy="104" r="56" stroke="#d2bfff" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="2 14" class="orbit-ccw"/>
+    <circle cx="92" cy="104" r="51" stroke="url(#ice-grad)" stroke-opacity="0.88" stroke-width="1.6" stroke-dasharray="48 110 18 144" stroke-linecap="round" class="orbit-cw"/>
+
+    <circle cx="92" cy="104" r="44" fill="#000000"/>
+    <text x="92" y="113" text-anchor="middle" class="sans" font-size="26" font-weight="700" fill="#f5f7fa">F</text>
+    <image x="48" y="60" width="88" height="88" href="data:image/jpeg;base64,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" clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"/>
+    <circle cx="92" cy="104" r="44" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+
+    <!-- Live Mint Status Node -->
+    <circle cx="124" cy="136" r="8" fill="#000000"/>
+    <circle cx="124" cy="136" r="5.5" stroke="#6ee7b7" stroke-width="1.3" class="beacon-ping"/>
+    <circle cx="124" cy="136" r="4" fill="#6ee7b7"/>
+  </g>
+
+  <!-- Identity Typography & Bio -->
+  <g>
+    <text x="168" y="62" class="mono" font-size="10" font-weight="600" letter-spacing="2.2" fill="#9be2ff">DEVELOPER  ·  SYSTEMS &amp; WEB</text>
+
+    <text x="168" y="96" class="sans" font-size="31" font-weight="700" letter-spacing="-0.8" fill="#f5f7fa">Sabareesh G</text>
+
+    <!-- Handle Pill -->
+    <rect x="364" y="72" width="104" height="26" rx="13" fill="#09090d" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="416" y="89" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#c9b8ff">@frozenofcl</text>
+
+    <!-- Minimal Starlight Sparkle -->
+    <path
+      d="M486 77 Q486 85 494 85 Q486 85 486 93 Q486 85 478 85 Q486 85 486 77 Z"
+      fill="url(#ice-grad)"
+      class="sig-dot"
+    />
+
+    <text x="168" y="124" class="sans" font-size="13.5" fill="#8e96a3">Trying to be a human — crafting software, quiet interfaces &amp; modern systems.</text>
+
+    <!-- Minimal Glass Meta Chips -->
+    <rect x="168" y="142" width="94" height="24" rx="12" fill="#08080b" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="215" y="157.5" text-anchor="middle" class="mono" font-size="10.5" fill="#9be2ff">frozenn.in</text>
+
+    <rect x="270" y="142" width="92" height="24" rx="12" fill="#08080b" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="316" y="157.5" text-anchor="middle" class="mono" font-size="10.5" fill="#8e96a3">Somewhere</text>
+
+    <rect x="370" y="142" width="218" height="24" rx="12" fill="#08080b" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="479" y="157.5" text-anchor="middle" class="mono" font-size="10.5" fill="#8e96a3">
+      <tspan fill="#f5f7fa" font-weight="600">36</tspan> repos · <tspan fill="#f5f7fa" font-weight="600">35</tspan> ★ · <tspan fill="#f5f7fa" font-weight="600">13</tspan> followers
+    </text>
+  </g>
+
+  <!-- Top-Right Aesthetic Status Pill -->
+  <g>
+    <rect x="656" y="50" width="188" height="30" rx="15" fill="#07070a" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+    <circle cx="675" cy="65" r="4.5" stroke="#6ee7b7" stroke-width="1.2" class="beacon-ping"/>
+    <circle cx="675" cy="65" r="3" fill="#6ee7b7"/>
+
+    <text x="690" y="69" class="mono st-1" font-size="10" font-weight="600" letter-spacing="0.8" fill="#f5f7fa">OPEN TO COLLAB</text>
+    <text x="690" y="69" class="mono st-2" font-size="10" font-weight="600" letter-spacing="0.8" fill="#9be2ff">SHIPPING SYSTEMS</text>
+    <text x="690" y="69" class="mono st-3" font-size="10" font-weight="600" letter-spacing="0.8" fill="#c9b8ff">EXPLORING AI &amp; RUST</text>
+  </g>
+
+  <!-- Specular Divider -->
+  <line x1="36" y1="192" x2="844" y2="192" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <g clip-path="url(#divider-clip)">
+    <rect x="36" y="191" width="120" height="1.6" fill="url(#divider-glint)" class="div-glint"/>
+  </g>
+
+  <!-- ==================== 2. BOTTOM CARDS (LANGUAGES + WAVEFORM) ==================== -->
+  <!-- Left: Languages Card -->
+  <g>
+    <rect x="36" y="212" width="476" height="130" rx="14" fill="#060609" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="54" y="236" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8e96a3">LANGUAGES</text>
+    <text x="494" y="236" text-anchor="end" class="mono" font-size="10" fill="#6b7382">33 original repos</text>
+
+    <!-- Proportional Stacked Bar (440px wide) -->
+    <g clip-path="url(#lang-clip)">
+      <rect x="54" y="250" width="150" height="8" fill="#5ea8ff"/>
+      <rect x="206" y="250" width="74" height="8" fill="#f2d06b"/>
+      <rect x="282" y="250" width="45" height="8" fill="#f0a07c"/>
+      <rect x="329" y="250" width="45" height="8" fill="#c9b8ff"/>
+      <rect x="376" y="250" width="31" height="8" fill="#6ee7b7"/>
+      <rect x="409" y="250" width="85" height="8" fill="#1e222b"/>
+      <rect x="54" y="250" width="100" height="8" fill="url(#glass-sheen)" class="lang-shimmer"/>
+    </g>
+
+    <!-- 3x2 Minimal Legend -->
+    <g class="sans" font-size="11.5">
+      <circle cx="59" cy="285" r="3.8" fill="#5ea8ff"/>
+      <text x="70" y="289" font-weight="600" fill="#f5f7fa">TypeScript <tspan font-weight="400" fill="#8e96a3">34%</tspan></text>
+
+      <circle cx="212" cy="285" r="3.8" fill="#f2d06b"/>
+      <text x="223" y="289" font-weight="600" fill="#f5f7fa">JavaScript <tspan font-weight="400" fill="#8e96a3">17%</tspan></text>
+
+      <circle cx="366" cy="285" r="3.8" fill="#f0a07c"/>
+      <text x="377" y="289" font-weight="600" fill="#f5f7fa">Rust <tspan font-weight="400" fill="#8e96a3">10%</tspan></text>
+
+      <circle cx="59" cy="314" r="3.8" fill="#c9b8ff"/>
+      <text x="70" y="318" font-weight="600" fill="#f5f7fa">Java <tspan font-weight="400" fill="#8e96a3">10%</tspan></text>
+
+      <circle cx="212" cy="314" r="3.8" fill="#6ee7b7"/>
+      <text x="223" y="318" font-weight="600" fill="#f5f7fa">Python <tspan font-weight="400" fill="#8e96a3">7%</tspan></text>
+
+      <circle cx="366" cy="314" r="3.8" fill="#555d6b"/>
+      <text x="377" y="318" font-weight="600" fill="#f5f7fa">Other <tspan font-weight="400" fill="#8e96a3">22%</tspan></text>
+    </g>
+  </g>
+
+  <!-- Right: Ambient Wave & Core Stack Card -->
+  <g>
+    <rect x="528" y="212" width="316" height="130" rx="14" fill="#060609" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="546" y="236" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#8e96a3">FREQUENCY</text>
+    <text x="826" y="236" text-anchor="end" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#6ee7b7">ONLINE</text>
+
+    <!-- Smooth Animated Dual Sine Horizon -->
+    <g clip-path="url(#wave-clip)" mask="url(#wave-fade)">
+      <line x1="544" y1="279" x2="826" y2="279" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <g transform="translate(544, 0)">
+        <path d="M0 286.44 L4 286.15 L8 285.62 L12 284.89 L16 283.97 L20 282.88 L24 281.67 L28 280.38 L32 279.04 L36 277.70 L40 276.40 L44 275.19 L48 274.10 L52 273.16 L56 272.41 L60 271.88 L64 271.57 L68 271.51 L72 271.68 L76 272.09 L80 272.72 L84 273.55 L88 274.56 L92 275.71 L96 276.97 L100 278.29 L104 279.63 L108 280.96 L112 282.22 L116 283.38 L120 284.39 L124 285.24 L128 285.88 L132 286.30 L136 286.49 L140 286.44 L144 286.15 L148 285.62 L152 284.89 L156 283.97 L160 282.88 L164 281.67 L168 280.38 L172 279.04 L176 277.70 L180 276.40 L184 275.19 L188 274.10 L192 273.16 L196 272.41 L200 271.88 L204 271.57 L208 271.51 L212 271.68 L216 272.09 L220 272.72 L224 273.55 L228 274.56 L232 275.71 L236 276.97 L240 278.29 L244 279.63 L248 280.96 L252 282.22 L256 283.38 L260 284.39 L264 285.24 L268 285.88 L272 286.30 L276 286.49 L280 286.44 L284 286.15 L288 285.62 L292 284.89 L296 283.97 L300 282.88 L304 281.67 L308 280.38 L312 279.04 L316 277.70 L320 276.40 L324 275.19 L328 274.10 L332 273.16 L336 272.41 L340 271.88 L344 271.57 L348 271.51 L352 271.68 L356 272.09 L360 272.72 L364 273.55 L368 274.56 L372 275.71 L376 276.97 L380 278.29 L384 279.63 L388 280.96 L392 282.22 L396 283.38 L400 284.39 L404 285.24 L408 285.88 L412 286.30 L416 286.49 L420 286.44 L424 286.15 L428 285.62 L432 284.89 L436 283.97 L440 282.88 L444 281.67 L448 280.38 L452 279.04 L456 277.70 L460 276.40 L464 275.19 L468 274.10 L472 273.16 L476 272.41 L480 271.88 L484 271.57 L488 271.51 L492 271.68 L496 272.09 L500 272.72 L504 273.55 L508 274.56 L512 275.71 L516 276.97 L520 278.29 L524 279.63 L528 280.96 L532 282.22 L536 283.38 L540 284.39 L544 285.24 L548 285.88 L552 286.30 L556 286.49 L560 286.44" stroke="#c9b8ff" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round" class="wave-2"/>
+        <path d="M0 279.00 L4 280.96 L8 282.87 L12 284.64 L16 286.24 L20 287.60 L24 288.69 L28 289.46 L32 289.90 L36 289.99 L40 289.72 L44 289.11 L48 288.18 L52 286.95 L56 285.47 L60 283.77 L64 281.93 L68 279.99 L72 278.01 L76 276.07 L80 274.23 L84 272.53 L88 271.05 L92 269.82 L96 268.89 L100 268.28 L104 268.01 L108 268.10 L112 268.54 L116 269.31 L120 270.40 L124 271.76 L128 273.36 L132 275.13 L136 277.04 L140 279.00 L144 280.96 L148 282.87 L152 284.64 L156 286.24 L160 287.60 L164 288.69 L168 289.46 L172 289.90 L176 289.99 L180 289.72 L184 289.11 L188 288.18 L192 286.95 L196 285.47 L200 283.77 L204 281.93 L208 279.99 L212 278.01 L216 276.07 L220 274.23 L224 272.53 L228 271.05 L232 269.82 L236 268.89 L240 268.28 L244 268.01 L248 268.10 L252 268.54 L256 269.31 L260 270.40 L264 271.76 L268 273.36 L272 275.13 L276 277.04 L280 279.00 L284 280.96 L288 282.87 L292 284.64 L296 286.24 L300 287.60 L304 288.69 L308 289.46 L312 289.90 L316 289.99 L320 289.72 L324 289.11 L328 288.18 L332 286.95 L336 285.47 L340 283.77 L344 281.93 L348 279.99 L352 278.01 L356 276.07 L360 274.23 L364 272.53 L368 271.05 L372 269.82 L376 268.89 L380 268.28 L384 268.01 L388 268.10 L392 268.54 L396 269.31 L400 270.40 L404 271.76 L408 273.36 L412 275.13 L416 277.04 L420 279.00 L424 280.96 L428 282.87 L432 284.64 L436 286.24 L440 287.60 L444 288.69 L448 289.46 L452 289.90 L456 289.99 L460 289.72 L464 289.11 L468 288.18 L472 286.95 L476 285.47 L480 283.77 L484 281.93 L488 279.99 L492 278.01 L496 276.07 L500 274.23 L504 272.53 L508 271.05 L512 269.82 L516 268.89 L520 268.28 L524 268.01 L528 268.10 L532 268.54 L536 269.31 L540 270.40 L544 271.76 L548 273.36 L552 275.13 L556 277.04 L560 279.00" stroke="url(#ice-grad)" stroke-opacity="0.92" stroke-width="1.8" stroke-linecap="round" class="wave-1"/>
+      </g>
+    </g>
+
+    <text x="546" y="324" class="mono" font-size="10.5" fill="#8e96a3">TS · React · Rust · Python · Node.js</text>
+  </g>
+
+  <!-- ==================== 3. MINIMAL FOOTER ==================== -->
+  <text x="36" y="366" class="mono" font-size="10" fill="#6b7382">github.com/frozenofcl</text>
+  <text x="844" y="366" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.6" fill="#6b7382">AMOLED // EDITION</text>
+</svg>
