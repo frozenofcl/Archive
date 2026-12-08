@@ -217,7 +217,7 @@
 
   <!-- Metric 3: Contributions -->
   <text x="526" y="414" class="mono" font-size="10" font-weight="600" letter-spacing="1.8" fill="#71717a">CONTRIBUTIONS</text>
-  <text x="526" y="450" class="mono" font-size="25" font-weight="600" fill="#ffffff">1,765</text>
+  <text x="526" y="450" class="mono" font-size="25" font-weight="600" fill="#ffffff">1,766</text>
 
   <circle cx="722" cy="410" r="2.8" fill="#7dd3fc" class="stat-dot" style="animation-delay: 1.6s;"/>
 
