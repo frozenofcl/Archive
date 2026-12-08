@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" fill="none" role="img" aria-label="Sabareesh G (@frozenofcl) — AMOLED Living Identity GitHub Profile Card">
+  <defs>
+    <!-- Pure #000000 AMOLED Subtle Aura -->
+    <radialGradient id="amoled-aura" cx="76.8%" cy="39.2%" r="34%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.055"/>
+      <stop offset="52%" stop-color="#bae6fd" stop-opacity="0.018"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="rim-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="scan-beam-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#7dd3fc" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#7dd3fc" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="scan-halo-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ultra-Subtle Monochrome Architectural Grid -->
+    <pattern id="amoled-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ffffff" stroke-opacity="0.042" stroke-width="0.8"/>
+    </pattern>
+
+    <!-- Metallic White-to-Silver Gradient for Display Name -->
+    <linearGradient id="name-metal" x1="54" y1="126" x2="54" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="62%" stop-color="#e4e4e7"/>
+      <stop offset="100%" stop-color="#9ca3af"/>
+    </linearGradient>
+
+    <!-- Smooth Radial Edge Feather for Monochrome Portrait -->
+    <radialGradient id="portrait-feather" cx="50%" cy="50%" r="50%">
+      <stop offset="68%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="92%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <mask id="portrait-edge-mask">
+      <circle cx="768" cy="196" r="120" fill="url(#portrait-feather)"/>
+    </mask>
+
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="999" height="499" rx="18"/>
+    </clipPath>
+
+    <clipPath id="portrait-circle-clip">
+      <circle cx="768" cy="196" r="120"/>
+    </clipPath>
+
+    <clipPath id="divider-clip">
+      <rect x="56" y="381" width="888" height="2"/>
+    </clipPath>
+
+    <!-- One-Shot Scan Reveal Curtain -->
+    <mask id="portrait-reveal-mask" maskUnits="userSpaceOnUse" x="644" y="72" width="248" height="248">
+      <rect x="644" y="72" width="248" height="248" fill="#ffffff" class="reveal-curtain"/>
+    </mask>
+
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      .display-sans { font-family: 'Bahnschrift', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Arial, sans-serif; }
+
+      @keyframes orbitSlow {
+        from { transform: rotate(0deg); }
+        to   { transform: rotate(360deg); }
+      }
+      @keyframes orbitCounter {
+        from { transform: rotate(360deg); }
+        to   { transform: rotate(0deg); }
+      }
+      @keyframes rimSlide {
+        0%   { transform: translateX(-260px); }
+        100% { transform: translateX(1040px); }
+      }
+      @keyframes dividerSlide {
+        0%   { transform: translateX(-160px); }
+        100% { transform: translateX(960px); }
+      }
+      @keyframes revealCurtain {
+        0%, 8% { transform: translateY(-248px); }
+        100%   { transform: translateY(0px); }
+      }
+      @keyframes scanLineSweep {
+        0%   { transform: translateY(0px); opacity: 0; }
+        8%   { transform: translateY(0px); opacity: 1; }
+        88%  { transform: translateY(242px); opacity: 1; }
+        100% { transform: translateY(248px); opacity: 0; }
+      }
+      @keyframes leftIdentityFade {
+        0%, 42% { opacity: 0; transform: translateY(6px); }
+        100%    { opacity: 1; transform: translateY(0px); }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 0.4; transform: scale(0.9); }
+        50%      { opacity: 1; transform: scale(1.2); }
+      }
+
+      .orbit-cw {
+        transform-origin: 768px 196px;
+        animation: orbitSlow 28s linear infinite;
+      }
+      .orbit-ccw {
+        transform-origin: 768px 196px;
+        animation: orbitCounter 40s linear infinite;
+      }
+      .rim-beam { animation: rimSlide 8s ease-in-out infinite; }
+      .div-beam { animation: dividerSlide 6.5s linear infinite; }
+      .reveal-curtain { animation: revealCurtain 2.8s ease-in-out 1 forwards; }
+      .scan-beam { animation: scanLineSweep 3.1s ease-in-out 1 forwards; }
+      .id-block { animation: leftIdentityFade 3.2s ease-out 1 forwards; }
+      .stat-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: dotPulse 3.2s ease-in-out infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .orbit-cw, .orbit-ccw, .rim-beam, .div-beam,
+        .reveal-curtain, .scan-beam, .id-block, .stat-dot {
+          animation: none !important;
+        }
+        .reveal-curtain { transform: translateY(0px) !important; opacity: 1 !important; }
+        .id-block { opacity: 1 !important; transform: none !important; }
+        .scan-beam, .rim-beam, .div-beam { opacity: 0 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- ==================== 0. PURE #000000 AMOLED CANVAS ==================== -->
+  <rect width="1000" height="500" rx="18" fill="#000000"/>
+  <rect width="1000" height="500" rx="18" fill="url(#amoled-grid)"/>
+  <rect width="1000" height="500" rx="18" fill="url(#amoled-aura)"/>
+
+  <!-- Top Border Specular Sweep -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="240" height="1.2" fill="url(#rim-sweep)" class="rim-beam"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="499" rx="18" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1"/>
+
+  <!-- ==================== 1. TOP BAR ==================== -->
+  <text x="56" y="42" class="mono" font-size="11" font-weight="500" letter-spacing="2.8" fill="#a1a1aa">FROZEN  /  LIVING IDENTITY</text>
+  <text x="944" y="42" text-anchor="end" class="mono" font-size="11" font-weight="500" letter-spacing="0.6" fill="#71717a">@frozenofcl</text>
+
+  <!-- ==================== 2. LEFT HERO TYPOGRAPHY ==================== -->
+  <g class="id-block">
+    <text x="56" y="114" class="mono" font-size="10.5" font-weight="600" letter-spacing="2.8" fill="#7dd3fc">HELLO, WORLD. I&apos;M</text>
+
+    <!-- Sleek Metallic Display Name -->
+    <text x="54" y="178" class="display-sans" font-size="62" font-weight="700" letter-spacing="-1.2" fill="url(#name-metal)">Sabareesh G</text>
+    <text x="56" y="218" class="mono" font-size="12.5" font-weight="500" letter-spacing="2.0" fill="#71717a">SOFTWARE &amp; SYSTEMS BUILDER</text>
+
+    <!-- Primary Languages & Location -->
+    <text x="56" y="276" class="mono" font-size="14.5" font-weight="500" letter-spacing="0.4" fill="#f4f4f5">Java  /  Python  /  Rust</text>
+    <text x="56" y="306" class="mono" font-size="11.5" letter-spacing="0.4" fill="#71717a">Somewhere  ·  frozenn.in</text>
+  </g>
+
+  <!-- ==================== 3. RIGHT PORTRAIT & ORBITAL RINGS ==================== -->
+  <!-- Concentric Orbital Radar Rings (Centered at 768, 196; lowest tick y=346 -> 36px clear of y=382 line) -->
+  <g>
+    <circle cx="768" cy="196" r="144" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+    <circle cx="768" cy="196" r="144" stroke="#e4e4e7" stroke-opacity="0.65" stroke-width="1.3" stroke-dasharray="56 200 18 190" stroke-linecap="round" class="orbit-cw"/>
+
+    <circle cx="768" cy="196" r="126" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="3.5 9" class="orbit-ccw"/>
+
+    <!-- Cardinal Micro-Ticks -->
+    <g stroke="#a1a1aa" stroke-opacity="0.45" stroke-width="1.1">
+      <line x1="768" y1="46" x2="768" y2="54"/>
+      <line x1="768" y1="338" x2="768" y2="346"/>
+      <line x1="618" y1="196" x2="626" y2="196"/>
+      <line x1="910" y1="196" x2="918" y2="196"/>
+    </g>
+  </g>
+
+  <!-- Crystal-Clear Monochrome Portrait with Radial Feather & One-Shot Scan Reveal -->
+  <g mask="url(#portrait-reveal-mask)">
+    <g mask="url(#portrait-edge-mask)">
+      <image x="648" y="76" width="240" height="240" href="data:image/jpeg;base64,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" preserveAspectRatio="xMidYMid slice"/>
+    </g>
+  </g>
+
+  <!-- Active Glowing Horizontal Scanline Beam (One-Shot) -->
+  <g clip-path="url(#portrait-circle-clip)">
+    <g class="scan-beam">
+      <rect x="644" y="58" width="248" height="28" fill="url(#scan-halo-grad)"/>
+      <rect x="644" y="71" width="248" height="2" fill="url(#scan-beam-grad)"/>
+    </g>
+  </g>
+
+  <!-- ==================== 4. BOTTOM METRICS STRIP ==================== -->
+  <line x1="56" y1="382" x2="944" y2="382" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+  <g clip-path="url(#divider-clip)">
+    <rect x="56" y="381" width="140" height="1.2" fill="url(#rim-sweep)" class="div-beam"/>
+  </g>
+
+  <!-- Metric 1: Repositories -->
+  <text x="56" y="414" class="mono" font-size="10" font-weight="600" letter-spacing="1.8" fill="#71717a">REPOSITORIES</text>
+  <text x="56" y="450" class="mono" font-size="25" font-weight="600" fill="#ffffff">{{REPOSITORIES}}</text>
+
+  <circle cx="272" cy="410" r="2.8" fill="#7dd3fc" class="stat-dot"/>
+
+  <!-- Metric 2: Stars -->
+  <text x="302" y="414" class="mono" font-size="10" font-weight="600" letter-spacing="1.8" fill="#71717a">STARS</text>
+  <text x="302" y="450" class="mono" font-size="25" font-weight="600" fill="#ffffff">{{STARS}}</text>
+
+  <circle cx="496" cy="410" r="2.8" fill="#7dd3fc" class="stat-dot" style="animation-delay: 0.8s;"/>
+
+  <!-- Metric 3: Contributions -->
+  <text x="526" y="414" class="mono" font-size="10" font-weight="600" letter-spacing="1.8" fill="#71717a">CONTRIBUTIONS</text>
+  <text x="526" y="450" class="mono" font-size="25" font-weight="600" fill="#ffffff">{{CONTRIBUTIONS}}</text>
+
+  <circle cx="722" cy="410" r="2.8" fill="#7dd3fc" class="stat-dot" style="animation-delay: 1.6s;"/>
+
+  <!-- Metric 4: Followers -->
+  <text x="752" y="414" class="mono" font-size="10" font-weight="600" letter-spacing="1.8" fill="#71717a">FOLLOWERS</text>
+  <text x="752" y="450" class="mono" font-size="25" font-weight="600" fill="#ffffff">{{FOLLOWERS}}</text>
+
+  <!-- Bottom Right Watermark -->
+  <text x="944" y="480" text-anchor="end" class="mono" font-size="10" letter-spacing="0.6" fill="#52525b">frozenn.in</text>
+</svg>
